@@ -1,5 +1,9 @@
 # Power & Utility Asset Intelligence Platform
 
+## Project Dashboard
+
+![Power & Utility Asset Intelligence Dashboard](02-Power-BI-Dashboard/Power_Utility_Asset_Intelligence_Dashboard.png)
+
 ### An End-to-End Digital Transformation Project Using Microsoft Fabric
 
 [![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-Data%20Platform-blueviolet)](https://www.microsoft.com/en-us/microsoft-fabric)
