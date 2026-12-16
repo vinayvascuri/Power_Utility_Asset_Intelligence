@@ -1,0 +1,17 @@
+work_order_id,asset_id,planned_start_date,maintenance_type,work_order_status,short_text,planned_duration_hours,actual_labor_hours,failure_id
+WO-0001,AST-250-BFP,2026-10-08,Corrective,Completed,Mechanical seal leakage,4.0,1.6,F-250-BFP-01
+WO-0002,AST-250-IDF,2026-10-12,Corrective,Completed,Excessive bearing vibration,6.0,2.4,F-250-IDF-01
+WO-0003,AST-250-GSU,2026-10-24,Corrective,Completed,Cooling fan failure,6.0,2.4,F-250-GSU-01
+WO-0004,AST-250-TG,2026-10-29,Corrective,Completed,Auxiliary lubrication issue,5.0,2.0,F-250-TG-01
+WO-0005,AST-500-BFP,2026-10-19,Corrective,Completed,Bearing temperature high,6.0,2.4,F-500-BFP-01
+WO-0006,AST-500-IDF,2026-10-22,Corrective,Completed,Fan bearing vibration,5.0,2.0,F-500-IDF-01
+WO-0007,AST-500-GSU,2026-10-27,Corrective,Completed,Transformer cooling issue,3.0,1.2,F-500-GSU-01
+WO-0008,AST-500-TG,2026-10-30,Corrective,Completed,Turbine lubrication issue,8.0,3.2,F-500-TG-01
+WO-PM-001,AST-250-BFP,2026-10-30,Preventive,Open,Scheduled inspection – Boiler Feedwater Pump,2.0,1.0,
+WO-PM-002,AST-250-IDF,2026-10-30,Preventive,Completed,Scheduled inspection – Induced Draft Fan,2.0,1.0,
+WO-PM-003,AST-250-GSU,2026-10-30,Preventive,Completed,Scheduled inspection – Generator Step-up Transformer,2.0,1.0,
+WO-PM-004,AST-250-TG,2026-10-30,Preventive,Completed,Scheduled inspection – Steam Turbine Generator,2.0,1.0,
+WO-PM-005,AST-500-BFP,2026-10-30,Preventive,Completed,Scheduled inspection – Boiler Feedwater Pump,2.0,1.0,
+WO-PM-006,AST-500-IDF,2026-10-30,Preventive,Completed,Scheduled inspection – Induced Draft Fan,2.0,1.0,
+WO-PM-007,AST-500-GSU,2026-10-30,Preventive,Completed,Scheduled inspection – Generator Step-up Transformer,2.0,1.0,
+WO-PM-008,AST-500-TG,2026-10-30,Preventive,Completed,Scheduled inspection – Steam Turbine Generator,2.0,1.0,

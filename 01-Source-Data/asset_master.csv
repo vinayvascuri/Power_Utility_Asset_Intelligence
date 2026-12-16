@@ -1,0 +1,9 @@
+asset_id,plant_id,asset_name,asset_type,system_name,unit_id,criticality,rated_capacity_value,rated_capacity_unit,rated_operating_pressure_or_voltage,pressure_or_voltage_unit,commissioning_year,replacement_cost_index,motor_rated_power_mw,motor_voltage_kv,motor_rated_current_a,commissioning_year_assumption_status
+AST-250-BFP,PLT-250,Boiler Feedwater Pump,Pump,Boiler Feedwater System,Unit 1,Critical,450,m3/h,16.0,bar,2014,18.0,2.5,6.6,261.6,Provisional plant-level assumption: 2014; applied to all assets at PLT-250
+AST-250-IDF,PLT-250,Induced Draft Fan,Fan,Boiler Draft System,Unit 1,High,950000,m3/h,,,2014,38000.0,1.5,6.6,157.0,Provisional plant-level assumption: 2014; applied to all assets at PLT-250
+AST-250-GSU,PLT-250,Generator Step-up Transformer,Transformer,Electrical System,Unit 1,Critical,300,MVA,230.0,kV,2014,12.0,,,,Provisional plant-level assumption: 2014; applied to all assets at PLT-250
+AST-250-TG,PLT-250,Steam Turbine Generator,Turbine Generator,Generation System,Unit 1,Critical,250,MW,16.5,bar,2014,250.0,,,,Provisional plant-level assumption: 2014; applied to all assets at PLT-250
+AST-500-BFP,PLT-500,Boiler Feedwater Pump,Pump,Boiler Feedwater System,Unit 1,Critical,850,m3/h,18.0,bar,2018,34.0,4.5,6.6,470.9,Provisional plant-level assumption: 2018; applied to all assets at PLT-500
+AST-500-IDF,PLT-500,Induced Draft Fan,Fan,Boiler Draft System,Unit 1,High,1750000,m3/h,,,2018,70000.0,3.0,6.6,313.9,Provisional plant-level assumption: 2018; applied to all assets at PLT-500
+AST-500-GSU,PLT-500,Generator Step-up Transformer,Transformer,Electrical System,Unit 1,Critical,600,MVA,400.0,kV,2018,24.0,,,,Provisional plant-level assumption: 2018; applied to all assets at PLT-500
+AST-500-TG,PLT-500,Steam Turbine Generator,Turbine Generator,Generation System,Unit 1,Critical,500,MW,24.0,bar,2018,500.0,,,,Provisional plant-level assumption: 2018; applied to all assets at PLT-500

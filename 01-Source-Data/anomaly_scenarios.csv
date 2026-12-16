@@ -1,0 +1,13 @@
+asset_id,synthetic_anomaly,start_hour_index,end_hour_index,start_timestamp_utc,end_timestamp_utc,affected_columns,version_note
+AST-250-BFP,Temperature and vibration increase,180,188,2026-10-08 12:00:00+00:00,2026-10-08 20:00:00+00:00,temperature_c; vibration_mm_s,Existing in previous dataset version
+AST-250-IDF,Vibration increase,410,416,2026-10-18 02:00:00+00:00,2026-10-18 08:00:00+00:00,vibration_mm_s,Existing in previous dataset version
+AST-250-GSU,Transformer temperature increase,560,565,2026-10-24 08:00:00+00:00,2026-10-24 13:00:00+00:00,temperature_c,Existing in previous dataset version
+AST-250-TG,Turbine-generator temperature and vibration increase,620,627,2026-10-26 20:00:00+00:00,2026-10-27 03:00:00+00:00,temperature_c; vibration_mm_s,Existing in previous dataset version
+AST-500-BFP,Temperature and vibration increase,180,188,2026-10-08 12:00:00+00:00,2026-10-08 20:00:00+00:00,temperature_c; vibration_mm_s,Existing in previous dataset version
+AST-500-IDF,Vibration increase,410,416,2026-10-18 02:00:00+00:00,2026-10-18 08:00:00+00:00,vibration_mm_s,Existing in previous dataset version
+AST-500-GSU,Transformer temperature increase,560,565,2026-10-24 08:00:00+00:00,2026-10-24 13:00:00+00:00,temperature_c,Existing in previous dataset version
+AST-500-TG,Turbine-generator temperature and vibration increase,620,627,2026-10-26 20:00:00+00:00,2026-10-27 03:00:00+00:00,temperature_c; vibration_mm_s,Existing in previous dataset version
+AST-250-BFP,Elevated motor current excursion (+35%),300,306,2026-10-13 12:00:00+00:00,2026-10-13 18:00:00+00:00,current_a,Newly injected in Version 3
+AST-500-BFP,Elevated motor current excursion (+35%),300,306,2026-10-13 12:00:00+00:00,2026-10-13 18:00:00+00:00,current_a,Newly injected in Version 3
+AST-250-IDF,Motor supply voltage sag (-9%),500,505,2026-10-21 20:00:00+00:00,2026-10-22 01:00:00+00:00,voltage_kv,Newly injected in Version 3
+AST-500-IDF,Motor supply voltage sag (-9%),500,505,2026-10-21 20:00:00+00:00,2026-10-22 01:00:00+00:00,voltage_kv,Newly injected in Version 3

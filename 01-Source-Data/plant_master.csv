@@ -1,0 +1,3 @@
+plant_id,plant_name,installed_capacity_mw,plant_type,unit_id
+PLT-250,250 MW Thermal Power Plant,250,Thermal,Unit 1
+PLT-500,500 MW Thermal Power Plant,500,Thermal,Unit 1
