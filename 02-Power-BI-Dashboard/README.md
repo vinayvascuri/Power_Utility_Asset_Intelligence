@@ -13,4 +13,5 @@ The dashboard provides visibility into:
 All data is synthetic and illustrative.
 
 
-https://github.com/vinayvascuri/Power_Utility_Asset_Intelligence/blob/main/02-Power-BI-Dashboard/Asset%20Intelligence.png
+<img width="1496" height="914" alt="Asset Intelligence" src="https://github.com/user-attachments/assets/a7af21fe-5357-4497-af3d-5224e9520ca5" />
+
