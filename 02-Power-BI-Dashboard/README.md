@@ -11,3 +11,6 @@ The dashboard provides visibility into:
 - Plant-level filtering and comparisons
 
 All data is synthetic and illustrative.
+
+
+https://github.com/vinayvascuri/Power_Utility_Asset_Intelligence/blob/main/02-Power-BI-Dashboard/Asset%20Intelligence.png
