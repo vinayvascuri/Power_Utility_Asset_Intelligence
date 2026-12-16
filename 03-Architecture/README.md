@@ -37,3 +37,7 @@ flowchart TD
 - Enterprise data governance and security
 
 **Note:** This is a prototype using synthetic data. Future enhancements are proposed capabilities, not implemented components.
+
+
+<img width="1196" height="562" alt="image" src="https://github.com/user-attachments/assets/b39bf5c5-1074-4724-ae71-b1ff7ea540ac" />
+
