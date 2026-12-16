@@ -2,7 +2,8 @@
 
 ## Project Dashboard
 
-![Power & Utility Asset Intelligence Dashboard](02-Power-BI-Dashboard/Power_Utility_Asset_Intelligence_Dashboard.png)
+<img width="1496" height="914" alt="Asset Intelligence" src="https://github.com/user-attachments/assets/a3fb3611-7667-480e-815e-c3f10177e5cd" />
+
 
 ### An End-to-End Digital Transformation Project Using Microsoft Fabric
 
